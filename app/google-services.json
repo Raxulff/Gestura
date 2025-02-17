@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "895999153312",
+    "project_id": "sign-design-55b2c",
+    "storage_bucket": "sign-design-55b2c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895999153312:android:a17a6136f2b42b184be5c5",
+        "android_client_info": {
+          "package_name": "com.example.signdesign"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "895999153312-idaq43m2jbfnoqpf72th0uej29stquee.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpINY9vdNnlroHMYARkxpGb6N3F9d_jYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "895999153312-idaq43m2jbfnoqpf72th0uej29stquee.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
